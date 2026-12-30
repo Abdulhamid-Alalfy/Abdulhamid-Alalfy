@@ -1,12 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abdelhamid</h1>
 
-<p align="center">
-  <strong>Software Engineer | C# &amp; .NET</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdelhameed-alalfy-83b41b284">LinkedIn</a>
-</p>
+<p align="center"><strong>Software Engineer | C# &amp; .NET</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/abdelhameed-alalfy-83b41b284">LinkedIn</a></p>
 
 ## About me
 
@@ -36,6 +31,9 @@ I'm a software engineer interested in building applications with C# and .NET. I 
 
 | Project | Description |
 | --- | --- |
+| [Fixora](https://github.com/Abdulhamid-Alalfy/FixoraApp) | A C# application built with .NET. |
+| [AppBook](https://github.com/Abdulhamid-Alalfy/AppBook) | A web application for books. |
+| [AppMovies](https://github.com/Abdulhamid-Alalfy/AppMovies) | A web application for movies. |
 | [LibraryManagement](https://github.com/Abdulhamid-Alalfy/LibraryManagement) | A C# console-based library management system with a layered architecture. |
 | [Tetris](https://github.com/Abdulhamid-Alalfy/Tetris) | A Tetris game built in C# using a 2D array. |
 | [ATM_APP](https://github.com/Abdulhamid-Alalfy/ATM_APP) | A C# project exploring the flow of ATM operations. |
